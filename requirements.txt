@@ -1,0 +1,13 @@
+# Runtime
+starlette>=0.40
+uvicorn>=0.30
+pydantic>=2
+python-multipart>=0.0.9
+psutil>=5.9
+requests>=2.31
+# Analysis & verification tools (Ruff is required for lint results; Bandit/Radon are used automatically when installed)
+ruff>=0.5
+pytest>=8
+bandit>=1.7
+radon>=6
+# Optional: fastapi is NOT required; this build uses Starlette directly (see README)

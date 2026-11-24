@@ -1,0 +1,12 @@
+services:
+  evoxis:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      EVOXIS_EXECUTION_MODE: ${EVOXIS_EXECUTION_MODE:-auto}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+    volumes: ["evoxis-data:/data"]
+volumes:
+  evoxis-data:
